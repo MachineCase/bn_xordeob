@@ -21,10 +21,8 @@ Useful for malware configs or global strings that get XOR'd immediately upon acc
 4. Run:
 
 ```python
-# Decipher and patch memory
 decode_from_here_lastwins()
 
-# Dry-run (preview only, no memory changes)
 decode_from_here_lastwins(patch=False)
 ```
 ## Configuration
