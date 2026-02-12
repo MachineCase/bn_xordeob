@@ -1,4 +1,3 @@
-exec(r"""
 from binaryninja import *
 import re
 import string
@@ -147,4 +146,3 @@ def decode_from_here_lastwins(patch=True, preview=True, min_len=6, min_score=0.8
         print(f"  ... ({len(patched)-20} a mais)")
 
 decode_from_here_lastwins(patch=True, preview=True)
-""")
